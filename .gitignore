@@ -1,0 +1,17 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+.venv/
+venv/
+.env
+dataset_cache/
+
+# Model artifacts are large; publish them separately from the source repo.
+*.pt
+*.safetensors
+*.bin
+*.zip
+nova_50m_bpe.json
+.hf-cache/

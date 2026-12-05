@@ -1,0 +1,9 @@
+# NOVA-LM Ollama manifest template.
+# This file becomes usable after a GGUF conversion for a supported architecture.
+FROM ./nova-50m.gguf
+
+PARAMETER temperature 0.6
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.12
+
+SYSTEM "You are NOVA-LM, a concise and helpful Korean AI assistant."
